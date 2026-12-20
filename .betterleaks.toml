@@ -1,0 +1,5 @@
+title = "website"
+minVersion = "2.0.0"
+
+[extend]
+useDefault = true
